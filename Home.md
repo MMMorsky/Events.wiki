@@ -1,7 +1,7 @@
 # Ruby on Rails harjoitustyö
 
 ## Linkki sovellukseen
-[Sovellus](https://maxintapahtumat.herokuapp.com/)
+[Events](https://maxintapahtumat.herokuapp.com/)
 
 
 ## Käyttötarkoitus
