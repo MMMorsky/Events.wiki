@@ -1,5 +1,9 @@
 # Ruby on Rails harjoitustyö
 
+## Linkki sovellukseen
+[Sovellus](https://maxintapahtumat.herokuapp.com/)
+
+
 ## Käyttötarkoitus
 Projektini aiheena oli Tapahtuma kalenteri. Jokin pieni yhteisö voi luoda kalenterin avulla tapahtumia. Tapahtumiin pystyy liittymään ja tapahtumia voi kommentoida.
 
